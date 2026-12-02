@@ -1,3 +1,19 @@
+let solicitudes = [];
+
+const campoCodigo = document.getElementById("codigo");
+const campoNombre = document.getElementById("nombre");
+const campoTipo = document.getElementById("tipo");
+const campoHoras = document.getElementById("horas");
+const campoNivel = document.getElementById("nivel");
+const campoFiltro = document.getElementById("filtro");
+const campoBuscar = document.getElementById("buscarCodigo");
+
+const textoMensaje = document.getElementById("mensaje");
+const cajaResultado = document.getElementById("resultadoBusqueda");
+const cuerpoTabla = document.getElementById("cuerpoTabla");
+const textoSinDatos = document.getElementById("sinDatos");
+const textoNombres = document.getElementById("listaNombres");
+
 const tiposEquipo = [
     { codigo: "E01",
     nombre: "Computador de escritorio",
@@ -20,21 +36,6 @@ const tiposEquipo = [
     tarifa: 60000 }
 ];
 
-let solicitudes = [];
-
-const campoCodigo = document.getElementById("codigo");
-const campoNombre = document.getElementById("nombre");
-const campoTipo = document.getElementById("tipo");
-const campoHoras = document.getElementById("horas");
-const campoNivel = document.getElementById("nivel");
-const campoFiltro = document.getElementById("filtro");
-const campoBuscar = document.getElementById("buscarCodigo");
-
-const textoMensaje = document.getElementById("mensaje");
-const cajaResultado = document.getElementById("resultadoBusqueda");
-const cuerpoTabla = document.getElementById("cuerpoTabla");
-const textoSinDatos = document.getElementById("sinDatos");
-const textoNombres = document.getElementById("listaNombres");
 
 function mostrarMensaje(texto, esError) {
     textoMensaje.textContent = texto;
