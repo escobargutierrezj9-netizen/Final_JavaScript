@@ -1,0 +1,28 @@
+Sistema web de seguimiento de mantenimiento
+
+Proyecto final de curso - Programación con JavaScript
+Tecnólogo en Análisis y Desarrollo de Software (ADSO) - SENA
+Ficha: 3491227
+Instructor: Deimer Miranda Montoya
+
+Integrantes
+
+- Joel Londoño Alvarez
+- Juan Manuel Escobar
+- Emmanuel Zapata Restrepo
+
+Descripción
+
+Aplicación web hecha con HTML, CSS y JavaScript (sin frameworks) para una empresa de soporte
+tecnológico. Permite registrar solicitudes de mantenimiento de equipos, determinar su prioridad,
+calcular el costo estimado del servicio y consultar los registros, todo sin recargar la página.
+
+Los datos se guardan en memoria (en un arreglo de objetos), por lo que se pierden al recargar la página.
+
+Estructura del proyecto
+
+proyecto-final/
+├── index.html
+├── css/
+│   └── estilos.css
+├── js/

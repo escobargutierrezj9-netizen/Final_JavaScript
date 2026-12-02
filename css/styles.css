@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 20px;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+h1, h2 {
+    color: #1389c8;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+
+.fila {
+    margin-bottom: 10px;
+}
+
+.campo {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+input, select {
+    padding: 6px;
+    border: 1px solid #999;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #0e8d74f1;
+    color: black;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+
+.secundario {
+    background-color: #d82727;
+}
+
+.mensaje {
+    font-weight: bold;
+}
+
+.error {
+    color: #b00020;
+}
+
+.resultado {
+    background-color: #f1f6ff;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+
+th {
+    background-color: #e3ebfa;
+}
+
+.alta {
+    color: #b00020;
+    font-weight: bold;
+}
+
+.media {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+.baja {
+    color: #1f7a4d;
+    font-weight: bold;
+}
+
+.indicadores p {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.total {
+    color: #1f3d7a;
+    font-size: 18px;
+}
